@@ -1,0 +1,71 @@
+.about-layout {
+    margin: 20px;
+    padding: 20px;
+    border: 3px solid #211e1e;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 3px #3a3596;
+    background-color: #10173a;
+}
+
+.Story{
+    display: flex;
+    align-items: flex-start;
+    gap: 4%;
+}
+
+.Story img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+.Film{
+    display: flex;
+    align-items: flex-start;
+    gap: 4%;
+}
+.Film img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+.Game{
+    display: flex;
+    align-items: flex-start;
+    gap: 4%;
+}
+.Game img {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.about-description {
+    flex: 1;
+    color: white;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.about-description h2 {
+    color: #8b84ed;
+}
+
+.f-carousel {
+    width: 400px;
+    height: 300px;
+}
+
+.f-carousel__slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#myCarousel2 {
+    --f-arrow-color: rgb(34, 0, 255);
+    --f-arrow-style: bold;
+    --f-arrow-hover-bg: #3328ff26;
+}

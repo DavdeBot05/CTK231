@@ -91,7 +91,8 @@ nav a:hover {
 .project {
     width: 24%;
     max-width: 290px;
-    max-height: 450px;}
+    max-height: 450px;
+}
 
 .project img {
     display: block;
